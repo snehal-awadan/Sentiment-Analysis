@@ -22,8 +22,8 @@ The model predicts whether a movie review is **Positive or Negative** based only
 
 Given a movie review, classify it as:
 
-* Positive 😊
-* Negative 😞
+* Positive 
+* Negative 
 
 ---
 
@@ -40,8 +40,6 @@ Given a movie review, classify it as:
 ## 📂 Project Structure
 
 ```
-.
-├── IMDB Dataset.csv
 ├── sentiment_model.pkl
 ├── tfidf_vectorizer.pkl
 ├── main.py
@@ -115,6 +113,9 @@ Used **TF-IDF (Term Frequency - Inverse Document Frequency)** to convert text in
   * `tfidf_vectorizer.pkl`
 
 ---
+
+## Dataset:
+Link : https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
 
 ## 🔮 Prediction Example
 
